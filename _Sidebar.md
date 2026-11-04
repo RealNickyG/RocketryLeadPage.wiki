@@ -6,14 +6,6 @@
 
 - [Developer Platform](Developer-Platform)
 
-## Changelog
-
-- [Changelog](changelog)
-- [Product update](changelog-2026-product-update)
-- [Product update](changelog-2026-product-update-1)
-- [Product update](changelog-2025-product-update)
-- [Product update](changelog-2025-product-update-1)
-
 ## International Shipping
 
 - [International Shipping](international-shipping)
