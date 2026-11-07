@@ -61,9 +61,9 @@ There are more things which can be provided / asked but these are deemed essenti
 
 Cars can be booked through the University system, and is described in the following page:
 
-{% content-ref url="https://app.gitbook.com/o/PkTR6QffSJo7cdpuwwgB/s/FPOZX5CA0X9PQ44FPY1g/" %}
-[Cars - Booking and Planning](https://app.gitbook.com/o/PkTR6QffSJo7cdpuwwgB/s/FPOZX5CA0X9PQ44FPY1g/)
-{% endcontent-ref %}
+### 🚗 Vehicle Booking and Planning
+
+📋 **[[Cars - Booking and Planning|cars-booking-and-planning]]**
 
 ### Basic Itinerary and Planner
 
