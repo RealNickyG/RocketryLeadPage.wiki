@@ -41,13 +41,14 @@ After all the paperwork is cleared, you need to finalize packing your cargo into
 
 As items are packed, you should be using a checklist of items to be packed, and ticking items off as they are placed within their box. This ensures that both you and the shipper know exactly what has been packed within the box, even if it is not on the Carnet. A blank document exists for use and is attached.
 
-{% file src="assets/international-shipping-IREC Packing List - Blank.docx" %}
-Blank Sheet
-{% endfile %}
+### 📦 IREC Packing List Documents
 
-{% file src="assets/international-shipping-IREC Packing List - Pelican Glovebox UPDATED.pdf" %}
-IREC Packing List Example
-{% endfile %}
+The following documents are provided for preparing and managing equipment shipments for IREC.
+
+| Document | Download |
+|---|---|
+| **Blank IREC Packing List** | [📄 Download Word Template](assets/international-shipping-IREC%20Packing%20List%20-%20Blank.docx) |
+| **IREC Packing List Example** | [📄 View PDF](assets/international-shipping-IREC%20Packing%20List%20-%20Pelican%20Glovebox%20UPDATED.pdf) |
 
 This document should be completed in full prior to shipping. The items on the list should be in order of Carnet items first, then other consumables after. The order of the Carnet items should be the order they appear on the Carnet item number list in ascending order.&#x20;
 
