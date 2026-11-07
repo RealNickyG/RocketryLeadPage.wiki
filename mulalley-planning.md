@@ -69,12 +69,18 @@ Cars can be booked through the University system, and is described in the follow
 
 To assist in planning, an example itinerary and planner has been attached from the first 2026 Mullaley launch event weekend. It displays the car and driver allocations, and leaving times for each car. It also displays a planner for what is happening each day and shifts on the bbq.&#x20;
 
-{% file src="assets/Mullaley.xlsx" %}
+The spreadsheet includes:
+- **Vehicle Allocations:** Assigned vehicles, drivers, and passengers.
+- **Departure Times:** Scheduled departure times for each vehicle.
+- **Daily Itinerary:** Planned activities and schedules for each day.
+- **BBQ Roster:** Allocated shifts and responsibilities for BBQ operations.
+
+| Document | Download |
+|---|---|
+| **2026 Mullaley Launch Weekend Itinerary and Planner** | [📊 Download Excel Spreadsheet](assets/Mullaley.xlsx) |
 
 ### Conduct
 
 With this being a large public event, that also will have the team attending for multiple days, the team must hold itself to our standards for conduct. Make sure all members are aware of these standards and what is expected from them. The page for this can be found here:
 
-{% content-ref url="https://app.gitbook.com/o/PkTR6QffSJo7cdpuwwgB/s/IhbOnxDIYFQz1GWvim0f/" %}
-[Conduct](https://app.gitbook.com/o/PkTR6QffSJo7cdpuwwgB/s/IhbOnxDIYFQz1GWvim0f/)
-{% endcontent-ref %}
+📋 **[[Conduct|conduct]]**
