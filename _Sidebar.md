@@ -2,10 +2,6 @@
 
 - [[Home]]
 
-## Home
-
-- [Developer Platform](Developer-Platform)
-
 ## International Shipping
 
 - [International Shipping](international-shipping)
