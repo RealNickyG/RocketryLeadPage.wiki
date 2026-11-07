@@ -15,13 +15,7 @@ Details and dates can change frequently, so make sure NSWRA's site is checked re
 
 Similar to Mullaley's and other local launch events, the team needs to know how many members will be in attendance and account for breakdowns. This follows the standard travel procedures and planning routines which can be found here:
 
-{% content-ref url="https://app.gitbook.com/o/PkTR6QffSJo7cdpuwwgB/s/FPOZX5CA0X9PQ44FPY1g/" %}
-[Cars - Booking and Planning](https://app.gitbook.com/o/PkTR6QffSJo7cdpuwwgB/s/FPOZX5CA0X9PQ44FPY1g/)
-{% endcontent-ref %}
-
-{% content-ref url="https://app.gitbook.com/o/PkTR6QffSJo7cdpuwwgB/s/FPOZX5CA0X9PQ44FPY1g/" %}
-[Cars - Booking and Planning](https://app.gitbook.com/o/PkTR6QffSJo7cdpuwwgB/s/FPOZX5CA0X9PQ44FPY1g/)
-{% endcontent-ref %}
+📋 **[[Cars - Booking and Planning|cars-booking-and-planning]]**
 
 ### Planning
 
