@@ -41,13 +41,7 @@ This will include contact information, when the package is expected to be ready 
 
 Also expected is a full list of items you expect to ship, with valuation and weights. This can be somewhat rough since you wont know exact weights but aim to be within 10kg for the initial quote.
 
-{% content-ref url="https://app.gitbook.com/o/PkTR6QffSJo7cdpuwwgB/s/Z7I8WqKZIA7RTPhk9A3T/" %}
-[International Shipping](https://app.gitbook.com/o/PkTR6QffSJo7cdpuwwgB/s/Z7I8WqKZIA7RTPhk9A3T/)
-{% endcontent-ref %}
-
-
-
-
+📋 **[[International Shipping|international-shipping]]**
 
 ### Flight Test
 
@@ -55,11 +49,7 @@ Plan to flight test at the earliest opportunity available with NSWRA in case of 
 
 This should be ran as similarly to how it will be ran at competition, with checksheets, inspections and only competition attendees assembling the rocket to find issues in the current plan and to gain more experience for the competition launch.
 
-{% content-ref url="https://app.gitbook.com/o/PkTR6QffSJo7cdpuwwgB/s/u0VIE6Ot7MVWqqwhJ5pM/" %}
-[Mulalley Planning](https://app.gitbook.com/o/PkTR6QffSJo7cdpuwwgB/s/u0VIE6Ot7MVWqqwhJ5pM/)
-{% endcontent-ref %}
-
-
+📋 **[[Mullaley Planning|mulalley-planning]]**
 
 
 
@@ -85,7 +75,9 @@ You should have launched prior to this meeting, as it will help your review imme
 
 For reference 2026's VFRR is attached below:
 
-{% embed url="https://youtu.be/Woi9BldOO00?list=PL26TGaGqauvd9sPUHNyxQaakuyBsguNM-" %}
+[![Watch on YouTube](https://img.youtube.com/vi/Woi9BldOO00/hqdefault.jpg)](https://youtu.be/Woi9BldOO00?list=PL26TGaGqauvd9sPUHNyxQaakuyBsguNM-)
+
+▶️ **[Watch Video on YouTube](https://youtu.be/Woi9BldOO00?list=PL26TGaGqauvd9sPUHNyxQaakuyBsguNM-)**
 
 
 
@@ -109,9 +101,9 @@ This is the final and largest deadline the team must meet prior to launch, where
 
 Attached is the submitted Tech report from 2026 as an example, and followed the correct at the time rules for the tech report.
 
-{% file src="assets/Team 005 Project Technical Report to the 2026 IREC.pdf" %}
-
-
+| Document | Download |
+|---|---|
+| **Team 005 – 2026 IREC Project Technical Report** | [📄 View PDF](assets/Team%20005%20Project%20Technical%20Report%20to%20the%202026%20IREC.pdf) |
 
 
 
