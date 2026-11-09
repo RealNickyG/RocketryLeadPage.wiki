@@ -4,6 +4,8 @@ NU Rocketry will attend and host many public events where the team will be repre
 
 This guide aims to show both what these standards and expectations are, as well as how to make sure they are maintained and upheld by the team at large during public events.
 
+***
+
 ### Standards and Expectations
 
 Most of the standards are rather straight forward and unsurprising, however at times excitement or frustration can make members forget to hold themselves to our standards and allow them to slip. So no matter how trivial or obvious any standard is, it is essential for everyone to be told to hold themselves to it, and be enforced by the team.
@@ -16,12 +18,16 @@ Broadly the standards we expect a NU Rocketry student and NU Rocketry as a team 
 * Presentable
 * Prepared
 
+***
+
 ### Helpful
 
 NU Rocketry is well known as a team that is happy to help others within reasonable means. This means if other teams require tools or assistance in any way that can be performed without detriment the teams performance or public image, the team is expected to help.\
 This means that the team maintains its friendly and helpful image as a team, and helps build relationships that team can leverage. for example, in competition points are often granted for sportsmanship. The teams helpfulness can also build relationships with industry or other important figures as well, such as the Rocketry Association, which often helps the team due to our special relationship from aiding setting up launch days, cooking BBQ s and assisting in packing up after launches as well.
 
 However in saying this, the team still should make sure that help provided is reasonable, that is only lend help if you are not currently essential to the team at the moment, and to not give away essential items immediately needed. For example, a Chief engineer should not help another team while they are needed to oversee flight critical assemblies and complete the necessary check sheets, but they can help after launch where they are not immediately needed. Another example is to not hand out a Allen key when its is currently or about to be needed in assembly prior to flight. Remember we are still a competition team, so the competition platform comes first, but otherwise the team should lend help wherever possible.
+
+***
 
 ### Respectful
 
@@ -30,6 +36,8 @@ As a product of the TA environment and the stresses of both University and compe
 Any team member can accidentally breach this standard, especially during competition due to the long stressful days, so it is important for all team members to understand the environment they are in and help maintain this standard by themselves and enforcing it to others regardless of seniority.
 
 Common breaches are by jokes at either other teams, industry partners / companies or competition expense. While this can feel harmless, remember not only can other external entities make assumptions of the team based of this, but other team members can repeat these offenses and have situations spiral from a joke to a serious situation. This is especially important for senior members as this sets the expectation for junior members to follow who aren't as cautious or understanding of the broader consequences. Also be careful while in the USA, as given the current political climate and the culture differences between Australia and home, many members have jokes about the US, however forget that they now are within the US. This means everyone should ensure while in public the team remains respectful.
+
+***
 
 ### Professional
 
@@ -40,6 +48,8 @@ NU Rocketry is a professional engineering team, meaning it has expectations to u
 * Team members planning to drink heavily or go out, should NEVER do so with NU Teams / NU Rocketry / University of Newcastle apparel on such as Hoodies, Shirts, hats or Cotton drill.
 * Illicit Substances are NEVER permitted at any University or NU Rocketry event, and should be reported to relevant authorities.
 
+***
+
 ### Presentable
 
 The team maintains its own respect and professionalism through the team maintaining a rigid standard for public events and competitions. These are
@@ -47,6 +57,8 @@ The team maintains its own respect and professionalism through the team maintain
 * ALL team members at competition or at a launch MUST wear identifiable NU Teams / NU Rocketry apparel. This makes wearing a NU Teams shirt compulsory but conditions may mean jackets or coats will cover the uniform, so steps should be taken to keep the iconography visible, such as wearing layers below the shirt or by wearing a NU Teams hoodie / Cotton drill on top.
 * During conferences or expos the team should wear their NU Teams shirt at all times, along with either black dress pants or non-ripped blue/black jeans. Depending on expectations, either formal shoes or steel toed shoes should be worn. A NU Teams hoodie / quarter zip is permitted if it is cold
 * All members of leadership MUST be identifiable at all times and maintain professionalism
+
+***
 
 ### Prepared
 
