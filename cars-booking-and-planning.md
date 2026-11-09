@@ -11,6 +11,8 @@ With University trips, the team has access to many different types of cars from 
 
 Remember that not only NU Rocketry or even NU Teams utilise these cars but also the university at large and some have even more volatility than others for reservations. For example the Chem-ENGG Ute can be spontaneously taken by the Geology discipline for trips and has been done even when reserved well in advance, so have backups ready, plan ahead and book as soon as you can. It is highly recommended that at the beginning of each year book essential trips such as Mullaleys and 2200 test launches and adjust the amount of cars taken to suit participants to make sure you can still attend the event. Don't forget to also coordinate these with the other teams as some may have clashing test days but do so in advance and respectfully, remember you work with the other teams just as much as your own in the end.
 
+***
+
 ### Travel Approval
 
 Prior to any trip, the University must be notified of travel. This applies to both domestic travel, to an external site as an official NU Teams / University group using university vehicles or international travel through the University.
@@ -18,22 +20,25 @@ Prior to any trip, the University must be notified of travel. This applies to bo
 This form is for the universities use to know where you are going, who is going, when you are going and what THEY need to book. That is, if you write what accommodation or travel arrangements you need they will book it, however if you plan on providing it yourself such as through an AirBNB or a hotel, you do not need to provide the information.
 
 An example of a Whalan trip approval form, a Mullaley trip approval form and an International IREC approval form is provided below for reference.
+>[!Important]
+>
+> ### 📄 Example Approval Forms
+>
+> | Document | Download |
+> |---|---|
+> | **Whalan Trip Approval Form** | [📄 View PDF](assets/NU%20Rocketry%2021022026CESE%20Travel%20Approval%20and%20Booking%20Form%20-%20Copy.pdf) |
+> | **Mullaley Trip Approval Form** | [📄 View PDF](assets/NU%20Rocketry%2006032026CESE%20Travel%20Approval%20and%20Booking%20Form%20Approved.pdf) |
+> | **International IREC Approval Form** | [📄 View PDF](assets/NU%20Rocketry%2009062026%20CESE%20Travel%20Approval%20and%20Booking%20Form%20INTERNATIONAL%20TRAVEL.pdf) |
 
-### 📄 Example Approval Forms
+The domestic forms that do not require accommodation booking should contain the name of every member in the team. This makes the process easier, since you can reuse it as needed with minimal edits.
 
-| Document | Download |
-|---|---|
-| **Whalan Trip Approval Form** | [📄 View PDF](assets/NU%20Rocketry%2021022026CESE%20Travel%20Approval%20and%20Booking%20Form%20-%20Copy.pdf) |
-| **Mullaley Trip Approval Form** | [📄 View PDF](assets/NU%20Rocketry%2006032026CESE%20Travel%20Approval%20and%20Booking%20Form%20Approved.pdf) |
-| **International IREC Approval Form** | [📄 View PDF](assets/NU%20Rocketry%2009062026%20CESE%20Travel%20Approval%20and%20Booking%20Form%20INTERNATIONAL%20TRAVEL.pdf) |
+This form after being filled out should then be sent to head of discipline for approval via email. After they approve the form the approval email should be forwarded to Malcolm to be sent to Head of School.
 
 The domestic forms that do not require accommodation booking should contain the name of every member in the team. This makes the process easier, since you can reuse it as needed with minimal edits.
 
 This form after being filled out should then be sent to head of discipline for approval via email. After they approve the form the approval email should be forwarded to Malcolm to be sent to Head of School.
 
-The domestic forms that do not require accommodation booking should contain the name of every member in the team. This makes the process easier, since you can reuse it as needed with minimal edits.
-
-This form after being filled out should then be sent to head of discipline for approval via email. After they approve the form the approval email should be forwarded to Malcolm to be sent to Head of School.
+***
 
 ### Hire Cars
 
