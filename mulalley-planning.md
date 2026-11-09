@@ -5,13 +5,16 @@ Because of this, many things must be planned in advance for the day(s) to run sm
 
 The planning which must be done for a rocket to be successful will not be discussed here, and is assumed to have been covered previously. This concerns itself with only the way in which the event should be ran by members of the team to be successful and reduce risk.
 
+***
+
 ### Event Planning
 
 The team should be aware, well before attendance at the event what will be launched at Mullaley by the team. This informs both the logistics behind the planning as well as the exceptions of the team while onsite.\
 It should be thought through if allowing of Certifications other than critical certifications is necessary and how many are expected as well since these can cause alot of strain on the team if managed incorrectly.
 
 
-> If you will be hosting non-critical certifications or launches at the site, it is prudent to assign a non-critical senior member to oversee the construction and preparation of each one to make sure they are compliant to NU Rocketry standards and expectations, and provide motors when deemed ready for flight to reduce stress on critical members and keep juniors engaged.
+> [!Important] 
+If you will be hosting non-critical certifications or launches at the site, it is prudent to assign a non-critical senior member to oversee the construction and preparation of each one to make sure they are compliant to NU Rocketry standards and expectations, and provide motors when deemed ready for flight to reduce stress on critical members and keep juniors engaged.
 
 
 
@@ -26,6 +29,8 @@ Gauge interest in attending afterwards and assign roles to accommodate the use o
 * Equipment packing list checkers
 
 Make sure these roles are known to EVERYONE and keep a public copy of job lists so they can be referenced at any point in time.
+
+***
 
 ### Accommodation
 
@@ -57,13 +62,17 @@ Essential to provide / reiterate in these forms are also:
 
 There are more things which can be provided / asked but these are deemed essential, so cater your form to how the event is being planned. Just remember to try and keep accessibility as high as possible while also trying to minimize the amount of forms you must create, amount of followup with members and workload just in gathering information since actually planning the day is far more important and requires as much time as possible to get right.
 
+***
+
 ### Cars
 
 Cars can be booked through the University system, and is described in the following page:
 
 ### 🚗 Vehicle Booking and Planning
-
+>[!Note]
 📋 **[[Cars - Booking and Planning|cars-booking-and-planning]]**
+
+***
 
 ### Basic Itinerary and Planner
 
@@ -75,12 +84,15 @@ The spreadsheet includes:
 - **Daily Itinerary:** Planned activities and schedules for each day.
 - **BBQ Roster:** Allocated shifts and responsibilities for BBQ operations.
 
-| Document | Download |
-|---|---|
-| **2026 Mullaley Launch Weekend Itinerary and Planner** | [📊 Download Excel Spreadsheet](assets/Mullaley.xlsx) |
+> [!NOTE]
+>
+> | Document | Download |
+> |---|---|
+> | **2026 Mullaley Launch Weekend Itinerary and Planner** | [📊 Download Excel Spreadsheet](assets/Mullaley.xlsx) |
+***
 
 ### Conduct
 
 With this being a large public event, that also will have the team attending for multiple days, the team must hold itself to our standards for conduct. Make sure all members are aware of these standards and what is expected from them. The page for this can be found here:
-
+>[!Note]
 📋 **[[Conduct|conduct]]**
