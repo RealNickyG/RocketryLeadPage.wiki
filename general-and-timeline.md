@@ -11,6 +11,8 @@ Application Window Opens Late in the year prior to IREC attendance. Leadership f
 
 
 
+***
+
 
 
 ### Progress Report 1 and Entry Fee
@@ -20,6 +22,8 @@ First Progress report is due by December, year before IREC. This reports the cur
 Has recently been performed as a Google / Microsoft form available on ESRA's website. Templates tend to exist now for this form, but tends to be released a month to a couple weeks prior to due date.
 
 
+
+***
 
 
 
@@ -31,6 +35,8 @@ Asks for very similar information as progress report 1, but expects more to have
 
 
 
+***
+
 
 
 ### Shipping Initial Contact
@@ -40,8 +46,10 @@ Contact Must be made to the shipping coordinator atleast 1 month prior to shippi
 This will include contact information, when the package is expected to be ready to ship (which must be atleast 1 month prior to event pickup date), dimensions of the package and weight, whether it contains dangerous goods, value and if you will be creating a carnet (YOU WILL).
 
 Also expected is a full list of items you expect to ship, with valuation and weights. This can be somewhat rough since you wont know exact weights but aim to be within 10kg for the initial quote.
+> [!NOTE]
+>📋 **[[International Shipping|international-shipping]]**
 
-📋 **[[International Shipping|international-shipping]]**
+***
 
 ### Flight Test
 
@@ -49,9 +57,12 @@ Plan to flight test at the earliest opportunity available with NSWRA in case of 
 
 This should be ran as similarly to how it will be ran at competition, with checksheets, inspections and only competition attendees assembling the rocket to find issues in the current plan and to gain more experience for the competition launch.
 
-📋 **[[Mullaley Planning|mulalley-planning]]**
+> [!NOTE]
+>📋 **[[Mullaley Planning|mulalley-planning]]**
 
 
+
+***
 
 ### Team Registration and Fees
 
@@ -64,6 +75,8 @@ Rocketeer Fee and Attendance fee will be due by now.&#x20;
 
 
 
+***
+
 
 ### Flight Readiness Review
 
@@ -73,14 +86,17 @@ This will require the presence of Dylan and Malcolm as well as all leadership fo
 
 You should have launched prior to this meeting, as it will help your review immensely. Questions tend to be based off information you have given in your progress reports or any general concerns they may have from previous years. If you have done well in your progress reports this should be a smooth experience if prepared well for.
 
-For reference 2026's VFRR is attached below:
+>[!Important]
+>For reference 2026's VFRR is attached below:
+>
+>[![Watch on YouTube](https://img.youtube.com/vi/Woi9BldOO00/hqdefault.jpg)](https://youtu.be/Woi9BldOO00?list=PL26TGaGqauvd9sPUHNyxQaakuyBsguNM-)
+>
+>▶️ **[Watch Video on YouTube](https://youtu.be/Woi9BldOO00?list=PL26TGaGqauvd9sPUHNyxQaakuyBsguNM-)**
 
-[![Watch on YouTube](https://img.youtube.com/vi/Woi9BldOO00/hqdefault.jpg)](https://youtu.be/Woi9BldOO00?list=PL26TGaGqauvd9sPUHNyxQaakuyBsguNM-)
-
-▶️ **[Watch Video on YouTube](https://youtu.be/Woi9BldOO00?list=PL26TGaGqauvd9sPUHNyxQaakuyBsguNM-)**
 
 
 
+***
 
 
 ### Progress Report 3
@@ -92,6 +108,8 @@ This will be the final progress report and update before the technical report, a
 
 
 
+***
+
 
 ### Technical Report, Poster, Podium Materials, School Participation Letter
 
@@ -99,12 +117,15 @@ A couple months prior to launch, the final tech report, poster materials, podium
 
 This is the final and largest deadline the team must meet prior to launch, where failure to meet this in team means the team will be disqualified from the competition, and a poor submission of the Tech Report will mean the loss of many easier points. This means the Tech report should be started as soon as possible, and much effort put into its writing, editing and revision. This should be completed atleast a week prior to submission to not only allow some stress alleviation but also allow for technical difficulties either from the team or the organizers to not cause missing the competition.
 
-Attached is the submitted Tech report from 2026 as an example, and followed the correct at the time rules for the tech report.
+>[!Important]
+>Attached is the submitted Tech report from 2026 as an example, and followed the correct at the time rules for the tech report.
+>
+>| Document | Download |
+>|---|---|
+>| **Team 005 – 2026 IREC Project Technical Report** | [📄 View PDF](assets/Team%20005%20Project%20Technical%20Report%20to%20the%202026%20IREC.pdf) |
 
-| Document | Download |
-|---|---|
-| **Team 005 – 2026 IREC Project Technical Report** | [📄 View PDF](assets/Team%20005%20Project%20Technical%20Report%20to%20the%202026%20IREC.pdf) |
 
+***
 
 
 ### Fly to US
@@ -118,6 +139,8 @@ In 2026 the team arrived a week prior to the competition, which also allowed 2 d
 
 
 
+***
+
 
 ### Pick Up rocket
 
@@ -125,10 +148,13 @@ Prior to competition you must pickup the rocket, whether it is with the sponsore
 
 If it is with the sponsored shipping coordinator, you will have a window of a few days to pickup the rocket from the warehouse. It is highly recommended that the team picks it up ASAP, ideally early on the first day it can be picked up so that the team can begin preparing, checking for damage and cross off needing to collect the rocket from its list.
 
-NOTE: ESRA does not officially endorse shipping back home afterwards. However, we were able to talk to the company and have the warehouse hold the rocket for a day while the company came to ESRA's warehouse to pick up the shipment to be shipped back home. Begin talking to the company about this at this point if you haven't already!
+>[!Note]
+ESRA does not officially endorse shipping back home afterwards. However, we were able to talk to the company and have the warehouse hold the rocket for a day while the company came to ESRA's warehouse to pick up the shipment to be shipped back home. Begin talking to the company about this at this point if you haven't already!
 
 
 
+
+***
 
 
 ### Conference Days
@@ -143,6 +169,8 @@ These are long days which will drain the team. Attendance is mandatory for the e
 
 
 
+***
+
 ### Launch
 
 Starting Early the day after the final conference day is the most important day of the compeition itself, the launch days. The team should be planning to launch on the first day, at the earliest opportunity.
@@ -156,6 +184,8 @@ After launching, the team should see if they can recover the rocket on the same 
 
 
 
+***
+
 
 ### Collect Rocket and Submit Data
 
@@ -167,6 +197,8 @@ Once this is done the team can rest easy, as they may now do as they wish for th
 
 
 
+***
+
 ### Ship Rocket Home
 
 Prior to flying home, the rocket needs to be sent for shipping in which ever way has been organized with the shipping company, whether it be at home pickup or to meet at a halfway location or to be left within an agreed warehouse for collection.
@@ -174,6 +206,8 @@ Prior to flying home, the rocket needs to be sent for shipping in which ever way
 
 
 
+
+***
 
 ### Fly Home
 
