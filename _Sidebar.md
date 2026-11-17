@@ -8,7 +8,7 @@
 
 ## General and Timeline
 
-- [Page](general-and-timeline)
+- [IREC Year Timeline](general-and-timeline)
 
 ## Landing Page
 
