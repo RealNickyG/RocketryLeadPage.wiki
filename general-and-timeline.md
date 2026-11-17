@@ -34,6 +34,10 @@ As well as other miscellaneous questions to gauge why NU Rocketry should compete
 
 ***
 
+### Team Member Selection
+The team will have to select who will be attending the IREC competition in person. This will be determined by essential and non-essential personnel requirements set by both the competition and the team. This means members should not be selected by their position in the team but for what benefit they bring us while in the US. For example, just because someone is a structures lead does not mean they must come, other senior or junior members may be a better fit for what the team requires of someone who will attend, such as ability to assemble and check the rocket, public speaking ability, work ethic etc. Consider everyone within the team.
+
+Also keep in consideration, the team wants to bring atleast 2 junior members for knowledge transfer as well. This means the two junior selected should be dependable, have a good work ethic and work well with the other members in attendance. Remember also they will not only be attending IREC, but also will have to attend test launches, ground tests, practice assemblies and dry runs so keep their schedules in mind as well. 
 
 
 ### Progress Report 1 and Entry Fee
