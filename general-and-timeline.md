@@ -56,7 +56,14 @@ Due Very early in the actual competition year.
 
 Asks for very similar information as progress report 1, but expects more to have been done by now, due to development. Will begin to ask about planning for the competition.
 
-
+This includes:
+- Planned tests (Launches, system tests, exjection / BP testing etc.)
+- Tests already taken
+- Fin flutter analysis (Safety factor, Velocity of flutter and max speed also stated)
+- Planned ignitors (Intended for 2 stage)
+- GPS tracker information (Power levels, manufacteror and frequency band)
+- Other Transmissions (Ground station, Payload, wireless control etc)
+- SRAD motor tests 
 
 ***
 
@@ -78,7 +85,10 @@ Also expected is a full list of items you expect to ship, with valuation and wei
 
 Plan to flight test at the earliest opportunity available with NSWRA in case of issues later. This is typically hosted in either March or April.
 
-This should be ran as similarly to how it will be ran at competition, with checksheets, inspections and only competition attendees assembling the rocket to find issues in the current plan and to gain more experience for the competition launch.
+This should be ran as similarly to how it will be ran at competition, with check sheets, inspections and only competition attendees assembling the rocket to find issues in the current plan and to gain more experience for the competition launch.
+
+> [!caution]
+> Evidence MUST be taken of flight and ground testing (Ejection testing) for competition. Ensure multiple people are taking video and photos, and remember to take videos and photos of recovery before touching the rocket for in-house analysis as well.
 
 > [!NOTE]
 >📋 **[[Mullaley Planning|mulalley-planning]]**
