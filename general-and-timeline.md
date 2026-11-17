@@ -5,7 +5,9 @@
 
 ### Application
 
-Application Window Opens Late in the year prior to IREC attendance. Leadership for IREC should be present as is done or be done by them if experienced enough
+Application Window Opens Late in the year prior to IREC attendance. Leadership for IREC should be present as is done or be done by them if experienced enough.
+
+Application should be available on a dedicated webpage on the ESRA and IREC website: https://www.esrarocket.org/
 
 This application will ask many general questions, to gauge:
 - What category you will compete in (10K , 30K and COTS or SRAD)
