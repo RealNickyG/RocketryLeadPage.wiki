@@ -39,6 +39,7 @@ As well as other miscellaneous questions to gauge why NU Rocketry should compete
 ### Progress Report 1 and Entry Fee
 
 First Progress report is due by December, year before IREC. This reports the current overall mission for the rocket such as competition category, planned motor, payload mission, avionics used etc.
+
 This will be a more in depth version of the initial application. These progress reports are used by both the competition and your safety reviewer to measure the teams progress, check rules compliance and ensure the team will be able to compete safely. You safety reviewer will be a good source of information on how you could improve your rocket and you will have to also setup a safety review meeting with them prior to competing as well, so getting to know them is important as soon as you receive this feedback. 
 
 >[!Note]
@@ -46,7 +47,7 @@ This will be a more in depth version of the initial application. These progress 
 
 Has recently been performed as a Google / Microsoft form available on ESRA's website. Templates tend to exist now for this form, but tends to be released a month to a couple weeks prior to due date.
 
-
+Also due will be the entry fee. This is a hard deadline, and missing it means non-attendace, so it is best to pay ASAP. **This historically has been about 400 USD**.
 
 ***
 
