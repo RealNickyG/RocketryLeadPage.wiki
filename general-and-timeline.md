@@ -7,6 +7,25 @@
 
 Application Window Opens Late in the year prior to IREC attendance. Leadership for IREC should be present as is done or be done by them if experienced enough
 
+This application will ask many general questions, to gauge:
+- What category you will compete in (10K , 30K and COTS or SRAD)
+- Platform size (Diameter of body tubes)
+- What motor you will be using
+- Payload Concept
+- Fin arrangement (Number, through-wall or surface mount, material etc)
+- Avionics setup (Parachutes, Flight Computers, Batteries etc)
+- Render of Rocket concept
+- Planned launches
+
+- Number of team members
+- Demographics of team (Gender identification, ages, disciplines studying etc.)
+- Name of Team leads and Staff
+- Team mentor Name
+
+- Social Media links (will also judge how active these are too!)
+
+As well as other miscellaneous questions to gauge why NU Rocketry should compete within the year comings IREC.
+
 **Expected window to be between October and November and Acceptance to be between November and December**
 
 
