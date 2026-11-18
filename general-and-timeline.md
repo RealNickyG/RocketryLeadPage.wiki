@@ -108,7 +108,9 @@ This should be ran as similarly to how it will be ran at competition, with check
 
 Each attendee must register by now, which will allow them to attend.
 
-This will include submission of a current Tripoli Card per member, so make sure every member has an up to date membership
+This will include submission of a current Tripoli Card per member, so make sure every member has an up to date membership and will not expire whilst at competition.
+
+Each attendee must pay 100USD for entry, however the academic advisor does not have to pay, as of 2026 since they dont count as a rocketeer. Despite this the team still paid the extra ticket incase of any issues. It will be up to you if you want to risk any issues in the event of changes or issues with ticketing.
 
 Rocketeer Fee and Attendance fee will be due by now.&#x20;
 
@@ -134,7 +136,9 @@ You should have launched prior to this meeting, as it will help your review imme
 >▶️ **[Watch Video on YouTube](https://youtu.be/Woi9BldOO00?list=PL26TGaGqauvd9sPUHNyxQaakuyBsguNM-)**
 
 
+There are alot of moving parts for this meeting. You will have to organise the meeting so everyone can be in attendance at once since the attendance of the Mentor (Brad Younger), your safety reviewer, Dylan and Malcolm as well as your IREC team that will be in attendance. Most likely your meeting will take place in the afternoon to accomodate your reviewers' US time zone.
 
+Prior to meeting practice what you will be saying and who will speak when. If you have done well in the progress reports you wont have any issues since these reports will be forming the main body of questions your reviewer will ask about. If you have any6 burning questions this is also a good opportunity to ask them near the end of the meeting when the review is complete.
 
 ***
 
