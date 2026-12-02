@@ -9,8 +9,14 @@ Limits should also account for "Unavoidable costs" and should also contain reaso
 >[!TIP]
 > From personal experience (in an IREC cycle), the items that should have the highest floats are: plane tickets, car hire and shipping costs. These items have the most volatility since they have the most factors that can greatly affect prices. Some of these are outside of the control of the team, such as when the university books tickets, fuel prices, what cars actually get assigned by the hire company etc. Remember that these items are some of the most important as these also determine whether or not the team can even compete so they should have a high float, up to 2x their projected budget depending on the item. Consult more senior / experienced members where you can on these items since personal experience will help you when budgeting these items most, as well as previous expenditure.
 
-> as an anecdote, the team spent far more than we were assured in car hire and plane tickets from the last year's team members based off of the marine teams experience in Florida. However the team remained adamant we could spend a lot in car hire and tickets and proven right. Take this into account when determining your budget and consulting senior members, since it is better to be safe than sorry.
+> As an anecdote, the team spent far more than we were assured in car hire and plane tickets from the last year's team members based off of the marine teams experience in Florida. However the team remained adamant we could spend a lot in car hire and tickets and proven right. Take this into account when determining your budget and consulting senior members, since it is better to be safe than sorry.
 
+An example document showing how the overall budget was constructed is provided below. Keep in mind however, your budget will be different to what is presented here, depending on what you are doing, how many members you have etc, and this was not the final budget the team utilize, but the initial estimate. **Use this as a reference for constructing a budget proposal rather than justifying your final budget**.
+> [!NOTE]
+>
+> | Document | Download |
+> |---|---|
+> | **2026 IREC Year Budget Proposal and Justification** | [📊 Download Excel Spreadsheet](assets/Mullaley.xlsx) |
 
 # Possible goals
 The team can have multiple goals, but should ensure these goals are meaningful and will help build the teams maturity, resources, professionalism and/or experience and should not prioritize individual managments' personal pursuits. For example meaningful goals can be "Improve IREC score from previous entry by 1 point" or "Promote team cohesion" etc, rather than individual projects.
