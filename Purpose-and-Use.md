@@ -8,3 +8,9 @@ However some are meant to remain mostly the same over time, intending to be a gu
 ***
 # Starting
 If you are planning an IREC competition cycle it is best to start in : [IREC-Year-Timeline](IREC-Year-Timeline) , as this guides you through a general IREC cycle, and when things should be done, gives nessisary guidance and leads into larger event planning such as launch events and shipping guides.
+
+***
+# Editing and Adding
+As stated previously, adding and editing the wiki is not only encouraged but expected. The way you do this can be difficult to initally work out but afterwards is rather easy. Files can be directly uploaded to the **Code** section of the repository and linked directly using links. Consider using folders and sub-directories to organise these files to avoid clutter. To make these files be immediatly downloadable from clicking on them, add "?raw=1" to the end of the link. Feel free to use existing sections and pages as a guide on how to do this.
+
+AI is a useful tool for formatting and learning how to correctly utilise this platform to its fullest using tables, lists, bullet points, text boxes (tip, caution, note etc.) among other, however you should never allow it to write pages for you! The point of this platform is to capture your experiences, tips, resources and guides from your perspective, not that of an AI. You may use it to help articulate your points if you dont know what to say but never ever copy and paste directly, as this dilutes your words and weakens the weight of your writing since you could not even be bothered to write it yourself, so why should another person be bothered to read it?
