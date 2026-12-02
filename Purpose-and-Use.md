@@ -7,4 +7,4 @@ However some are meant to remain mostly the same over time, intending to be a gu
 
 ***
 # Starting
-If you are planning an IREC competition cycle it is best to start in : [IREC Timeline](Irec Timeline) , as this guides you through a general IREC cycle, and when things should be done, gives nessisary guidance and leads into larger event planning such as launch events and shipping guides.
+If you are planning an IREC competition cycle it is best to start in : [IREC-Year-Timeline](IREC-Year-Timeline) , as this guides you through a general IREC cycle, and when things should be done, gives nessisary guidance and leads into larger event planning such as launch events and shipping guides.
