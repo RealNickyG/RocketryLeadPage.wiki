@@ -16,7 +16,7 @@ An example document showing how the overall budget was constructed is provided b
 >
 > | Document | Download |
 > |---|---|
-> | **2026 IREC Year Budget Proposal and Justification** | [📊 Download Excel Spreadsheet](2025-2026_budget_Initial.xlsx) |
+> | **2026 IREC Year Budget Proposal and Justification** | [📊 Download Excel Spreadsheet](https://github.com/RealNickyG/RocketryLeadPage/blob/main/2025-2026%20budget%20Initial.xlsx) |
 
 # Possible goals
 The team can have multiple goals, but should ensure these goals are meaningful and will help build the teams maturity, resources, professionalism and/or experience and should not prioritize individual managments' personal pursuits. For example meaningful goals can be "Improve IREC score from previous entry by 1 point" or "Promote team cohesion" etc, rather than individual projects.
