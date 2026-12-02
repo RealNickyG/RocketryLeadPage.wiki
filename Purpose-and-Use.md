@@ -23,4 +23,5 @@ The following shows how to upload files and configure them for download in a tab
 | **Step 2** | <img src="https://raw.githubusercontent.com/RealNickyG/RocketryLeadPage/main/Upload_Process_2.png" width="700"> |
 | **Step 3** | <img src="https://raw.githubusercontent.com/RealNickyG/RocketryLeadPage/main/Upload_Process_3.png" width="700"> |
 
+## AI and How to Use It **Correctly**
 AI is a useful tool for formatting and learning how to correctly utilise this platform to its fullest using tables, lists, bullet points, text boxes (tip, caution, note etc.) among other, however you should never allow it to write pages for you! The point of this platform is to capture your experiences, tips, resources and guides from your perspective, not that of an AI. You may use it to help articulate your points if you dont know what to say but never ever copy and paste directly, as this dilutes your words and weakens the weight of your writing since you could not even be bothered to write it yourself, so why should another person be bothered to read it?
