@@ -13,8 +13,10 @@ If you are planning an IREC competition cycle it is best to start in : [IREC-Yea
 # Editing and Adding
 As stated previously, adding and editing the wiki is not only encouraged but expected. The way you do this can be difficult to initally work out but afterwards is rather easy. Files can be directly uploaded to the **Code** section of the repository and linked directly using links. Consider using folders and sub-directories to organise these files to avoid clutter. To make these files be immediatly downloadable from clicking on them, add "?raw=1" to the end of the link. Feel free to use existing sections and pages as a guide on how to do this.
 
-| Step 1 | Step 2 | Step 3 |
-|:---:|:---:|:---:|
-| <img src="https://raw.githubusercontent.com/RealNickyG/RocketryLeadPage/main/Upload_Process_1.png" width="300"> | <img src="https://raw.githubusercontent.com/RealNickyG/RocketryLeadPage/main/Upload_Process_2.png" width="300"> | <img src="https://raw.githubusercontent.com/RealNickyG/RocketryLeadPage/main/Upload_Process_3.png" width="300"> |
+| Step | Image |
+|:---:|:---:|
+| **Step 1** | <img src="https://raw.githubusercontent.com/RealNickyG/RocketryLeadPage/main/Upload_Process_1.png" width="700"> |
+| **Step 2** | <img src="https://raw.githubusercontent.com/RealNickyG/RocketryLeadPage/main/Upload_Process_2.png" width="700"> |
+| **Step 3** | <img src="https://raw.githubusercontent.com/RealNickyG/RocketryLeadPage/main/Upload_Process_3.png" width="700"> |
 
 AI is a useful tool for formatting and learning how to correctly utilise this platform to its fullest using tables, lists, bullet points, text boxes (tip, caution, note etc.) among other, however you should never allow it to write pages for you! The point of this platform is to capture your experiences, tips, resources and guides from your perspective, not that of an AI. You may use it to help articulate your points if you dont know what to say but never ever copy and paste directly, as this dilutes your words and weakens the weight of your writing since you could not even be bothered to write it yourself, so why should another person be bothered to read it?
