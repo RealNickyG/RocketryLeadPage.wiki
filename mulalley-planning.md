@@ -62,6 +62,8 @@ Essential to provide / reiterate in these forms are also:
 
 There are more things which can be provided / asked but these are deemed essential, so cater your form to how the event is being planned. Just remember to try and keep accessibility as high as possible while also trying to minimize the amount of forms you must create, amount of followup with members and workload just in gathering information since actually planning the day is far more important and requires as much time as possible to get right.
 
+>[!Tip]
+> From experience it is best to always book the bilabong hotel as their prices are cheap and we know they are reliable. Use your knowledge of the team to put people together into rooms, that is make sure allocations wont fight amongst each other and have mono-gendered rooms for comfort. If the launch weekend is a test launch, try to have competition team members in the same room and close to each other so they can collaborate and prepare prior to launches when needed for practice and preparation with minimal interruption and issues.
 ***
 
 ### Cars
