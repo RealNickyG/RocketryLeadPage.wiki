@@ -1,4 +1,4 @@
-# NU Rocketry General Planning
+# NU Rocketry General Planning Home Page
 
 
 
