@@ -42,5 +42,16 @@ Github markdown has a few inbuild formatting tricks you can use to help articula
 >[!caution]
 > Similar to a warning but is intended to be more serious in nature or higher in importance
 
+For more advanced formatting tricks you can do check the following guides made by github themselves:
+<details>
+<summary><strong>⌨️ Github Markdown Formatting and Writing Guides </strong></summary>
+
+### Guide links
+
+- https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+- https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting
+
+</details>
+
 ## AI and How to Use It **Correctly**
 AI is a useful tool for formatting and learning how to correctly utilise this platform to its fullest using tables, lists, bullet points, text boxes (tip, caution, note etc.) among other, however you should never allow it to write pages for you! The point of this platform is to capture your experiences, tips, resources and guides from your perspective, not that of an AI. You may use it to help articulate your points if you dont know what to say but never ever copy and paste directly, as this dilutes your words and weakens the weight of your writing since you could not even be bothered to write it yourself, so why should another person be bothered to read it?
