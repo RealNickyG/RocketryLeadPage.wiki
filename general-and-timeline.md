@@ -2,7 +2,8 @@
 
 This page serves as a guide for leaders in an IREC design cycle, beginning from when team applications are due. Hard dates are not provided since they are liable to change, and you should not rely on this page for dates, but for general timings when things should be done, worked on as well as for future planning. Use this page in conjunction with your official IREC timeline / key dates given by the competition for the most effective use of this resource.
 
-
+>[!tip]
+> As a general rule for deliverables during the cycle, you should NEVER submit on an item on the day it is due. There are many issues that can crop up, and the competition will leave you high and dry if you leave items to last minute and run into issues. **Always plan to submit well before anything is due, and set internal deadlines within the team to have the item due at least 2 weeks prior to its true due date**. This will give you a good buffer to improve your documents before submission, as well as making sure that when clashing commitments come up with other members, minimal stress will occur since you have time to accommodate. **Remember, you are also working within a university student group so assignments, holidays, exams and appointments can come up unexpectedly and throw plans into disarray.**
 ***
 
 ### Application
@@ -32,7 +33,8 @@ As well as other miscellaneous questions to gauge why NU Rocketry should compete
 
 **Expected window to be between October and November and Acceptance to be between November and December**
 
-
+>[!tip]
+> To get statistics for this submission, use a Microsoft form. Make it as easy to access as possible by removing the need to login, and ask all necessary questions. Make sure it is due WELL before you plan to submit the application so you don't need to chase up submissions.
 
 ***
 
