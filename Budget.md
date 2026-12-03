@@ -34,4 +34,11 @@ The most expensive team expenditures to expect in a launch weekend are motors an
 # 2026 Final Budget
 Find attached the final budget from 2026. This budget includes the intial estimates of price from budget planning as well as the actual price it costed. Use this as a guide to see how much things can cost. It is reccomended to use a similar style in donoting your budget, since it allows future leads to see the disparity between actual cost and predicted cost. Ideally it should also explain why the difference exists if nessisary, such as an increase in fuel prices, a discount, unknowns etc.
 
-https://github.com/RealNickyG/RocketryLeadPage/blob/main/2026%20Rocketry%20Budget%203-12-26.xlsx?raw=1
+> [!NOTE]
+>
+> | Document | Download |
+> |---|---|
+> | **2026 IREC Year Budget** | [📊 Download Excel Spreadsheet](
+https://github.com/RealNickyG/RocketryLeadPage/blob/main/2026%20Rocketry%20Budget%203-12-26.xlsx?raw=1) |
+
+
