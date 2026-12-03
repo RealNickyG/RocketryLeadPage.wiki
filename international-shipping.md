@@ -86,7 +86,8 @@ As of writing IREC's offical shipping handler is Flagship forwarding. We had use
 Use these documents as reference and as a template to help you in contacting your shipping handler, even if the company or service you choose to use is different.
 
 >[!tip]
-> In 2026 we were the first team to contact the handler, sending the email on the 16th of March. It is important to note that the timeline provided by IREC is actually not followed by the coordinator and is more a guideline. We instead built a relationship with the coordinator, and were given more useful timelines that they could follow. I reccomend doing similar and have a discussion with your coordinator and build a good relationship. This also allowed us to use this company to ship back to Australia even when the competition said they wouldnt.
+> In 2026 we were the first team to contact the handler, sending the email on the 16th of March. It is important to note that the timeline provided by IREC is actually not followed by the coordinator and is more a guideline. We instead built a relationship with the coordinator, and were given more useful timelines that they could follow. I recommend doing similar and have a discussion with your coordinator and build a good relationship. This also allowed us to use this company to ship back to Australia even when the competition said they wouldn't.
+
 ***
 
 ### Pickup
