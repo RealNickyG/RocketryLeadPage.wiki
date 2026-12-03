@@ -41,6 +41,9 @@ Since this is the case, not everything is logged on the Carnet. "Consumable item
 
 The price of your Carnet entirely depends on the value of what you are shipping, similar to insurance. The more valuable your cargo the higher the bond price
 
+>[!tip]
+> From experience the carnet should be requested as soon as your main items are known, since non-consumable items should be well known prior to shipping. You should already know you will be shipping motor hardware, the rocket itself, recovery hardware, BP safety equipment the BP box etc. Double check and finalize this list and have it sent off ASAP. Since pricing is based off how fast the department of Commerce has to produce the document it will be cheaper with standard timing. You should have it picked up by a team member to save on having it delivered, however be careful who you choose. There will be a lot of back and forth with your shipping coordinator and Commerce, since you will need both a Carnet for the shipping and plane items as well as the shipping company will want the carnet hand delivered to their office, so try to not have the same person do all the deliveries to prevent over-working. Ideally submit both the plane and shipping carnet at the same time if possible.
+
 ### Check sheets and Final Processes
 
 After all the paperwork is cleared, you need to finalize packing your cargo into your chosen shipping vessels. Care should be take to ensure the items wont break or be damaged in transport by how they are packed and organized within the box. Packing foams, bubble wrap, cloth or smaller storage containers should be utilized where best applicable to make sure nothing is damaged.
