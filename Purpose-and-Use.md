@@ -18,11 +18,13 @@ To make these files be immediatly downloadable from clicking on them, add "?raw=
 The following shows how to upload files and configure them for download in a table:
 <details>
 <summary><strong>📝 Uploading Files Guides </strong></summary>
+
 | Step | Image |
 |:---:|:---:|
 | **Step 1** | <img src="https://raw.githubusercontent.com/RealNickyG/RocketryLeadPage/main/Upload_Process_1.png" width="700"> |
 | **Step 2** | <img src="https://raw.githubusercontent.com/RealNickyG/RocketryLeadPage/main/Upload_Process_2.png" width="700"> |
 | **Step 3** | <img src="https://raw.githubusercontent.com/RealNickyG/RocketryLeadPage/main/Upload_Process_3.png" width="700"> |
+
 </details>
 ##
 # Sections
