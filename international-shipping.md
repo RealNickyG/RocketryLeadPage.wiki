@@ -58,7 +58,7 @@ The following documents are provided for preparing and managing equipment shipme
 
 | Document | Download |
 |---|---|
-| **Blank IREC Packing List** | [📄 Download Word Template](assets/international-shipping-IREC%20Packing%20List%20-%20Blank.docx) |
+| **Blank IREC Packing List** | [📄 Download Word Template](assets/international-shipping-IREC%20Packing%20List%20-%20Blank.docx?raw=1) |
 | **IREC Packing List Example** | [📄 View PDF](assets/international-shipping-IREC%20Packing%20List%20-%20Pelican%20Glovebox%20UPDATED.pdf) |
 
 This document should be completed in full prior to shipping. The items on the list should be in order of Carnet items first, then other consumables after. The order of the Carnet items should be the order they appear on the Carnet item number list in ascending order.&#x20;
