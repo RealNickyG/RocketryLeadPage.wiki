@@ -39,6 +39,7 @@ The team will have to select who will be attending the IREC competition in perso
 
 Also keep in consideration, the team wants to bring atleast 2 junior members for knowledge transfer as well. This means the two junior selected should be dependable, have a good work ethic and work well with the other members in attendance. Remember also they will not only be attending IREC, but also will have to attend test launches, ground tests, practice assemblies and dry runs so keep their schedules in mind as well. 
 
+***
 
 ### Progress Report 1 and Entry Fee
 
