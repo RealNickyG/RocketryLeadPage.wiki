@@ -1,6 +1,7 @@
 # NU Rocketry Documentation
 
 - [[Home]]
+- [[Purpose-and-Use]]
 
 ## International Shipping
 
