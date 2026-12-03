@@ -72,7 +72,7 @@ Repeat until all boxes are filled and filed. Double check ALL Carnet items are p
 ***
 # IREC Shipping Handler
 
-As of writing IREC's offical shipping handler is Flagship forwarding. We had used this company in 2026 to ship our goods to the US, and had minimal issues. 
+As of writing IREC's offical shipping handler is Flagship forwarding. We had used this company in 2026 to ship our goods to the US, and in the intial contact email sent the following documents to begin the shipping process. 
 
 >[!Important]
 >
@@ -83,7 +83,10 @@ As of writing IREC's offical shipping handler is Flagship forwarding. We had use
 > | **Shipping Form** | [📄 View File](https://github.com/RealNickyG/RocketryLeadPage/blob/main/University%20of%20Newcastle%20IREC%20Shipping%20Team%205.docx) |
 > | **Initial Cargo List** | [📄 View File](https://github.com/RealNickyG/RocketryLeadPage/blob/main/University%20of%20Newcastle%20IREC%202026%20Cargo.xlsx) |
 
+Use these documents as reference and as a template to help you in contacting your shipping handler, even if the company or service you choose to use is different.
 
+>[!tip]
+> In 2026 we were the first team to contact the handler, sending the email on the 16th of March. It is important to note that the timeline provided by IREC is actually not followed by the coordinator and is more a guideline. We instead built a relationship with the coordinator, and were given more useful timelines that they could follow. I reccomend doing similar and have a discussion with your coordinator and build a good relationship. This also allowed us to use this company to ship back to Australia even when the competition said they wouldnt.
 ***
 
 ### Pickup
