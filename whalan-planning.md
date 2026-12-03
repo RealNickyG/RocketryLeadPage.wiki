@@ -23,4 +23,4 @@ Because of the early start and location, the team must set out early in the morn
 
 Make sure to plan what the purpose of the launch day will be, and try to accommodate resources and set expectations accordingly.
 
-### x
+### 
