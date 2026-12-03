@@ -2,7 +2,7 @@
 
 - [[Home]]
 - [[Purpose-and-Use]]
-
+- [[Budget]]
 ## International Shipping
 
 - [International Shipping](international-shipping)
