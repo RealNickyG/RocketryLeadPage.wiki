@@ -38,7 +38,6 @@ Find attached the final budget from 2026. This budget includes the intial estima
 >
 > | Document | Download |
 > |---|---|
-> | **2026 IREC Year Budget** | [📊 Download Excel Spreadsheet](
-https://github.com/RealNickyG/RocketryLeadPage/blob/main/2026%20Rocketry%20Budget%203-12-26.xlsx?raw=1) |
+> | **2026 IREC Year Budget** | [📊 Download Excel Spreadsheet](https://github.com/RealNickyG/RocketryLeadPage/blob/main/2026%20Rocketry%20Budget%203-12-26.xlsx?raw=1) |
 
 
