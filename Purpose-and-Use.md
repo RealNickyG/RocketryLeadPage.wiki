@@ -7,11 +7,13 @@ However some are meant to remain mostly the same over time, intending to be a gu
 
 ***
 # Starting
-If you are planning an IREC competition cycle it is best to start in : [IREC-Year-Timeline](IREC-Year-Timeline) , as this guides you through a general IREC cycle, and when things should be done, gives nessisary guidance and leads into larger event planning such as launch events and shipping guides.
+If you are planning an IREC competition cycle it is best to start in : [IREC-Year-Timeline](IREC-Year-Timeline) , as this guides you through a general IREC cycle, and when things should be done, gives necessary guidance and leads into larger event planning such as launch events and shipping guides.
+
+The right hand side also has a navigation tab, so you can browse the main pages of this wiki. Navigate these as needed.
 
 ***
 # Editing and Adding
-As stated previously, adding and editing the wiki is not only encouraged but expected. The way you do this can be difficult to initally work out but afterwards is rather easy. Files can be directly uploaded to the **Code** section of the repository and linked directly using links. Consider using folders and sub-directories to organise these files to avoid clutter. 
+As stated previously, adding and editing the wiki is not only encouraged but expected. The way you do this can be difficult to initially work out but afterwards is rather easy. Files can be directly uploaded to the **Code** section of the repository and linked directly using links. Consider using folders and sub-directories to organise these files to avoid clutter. 
 
 To make these files be immediatly downloadable from clicking on them, add "?raw=1" to the end of the link. Feel free to use existing sections and pages as a guide on how to do this.
 
