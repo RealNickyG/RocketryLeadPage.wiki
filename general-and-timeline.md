@@ -56,6 +56,9 @@ Has recently been performed as a Google / Microsoft form available on ESRA's web
 
 Also due will be the entry fee. This is a hard deadline, and missing it means non-attendace, so it is best to pay ASAP. **This historically has been about 400 USD**.
 
+>[!tip]
+> 2026 Progress report 1: https://github.com/RealNickyG/RocketryLeadPage/blob/main/Team5_UniversityofNewcastle_Progress_Report_1.docx?raw=1
+
 ***
 
 
@@ -74,6 +77,10 @@ This includes:
 - GPS tracker information (Power levels, manufacteror and frequency band)
 - Other Transmissions (Ground station, Payload, wireless control etc)
 - SRAD motor tests 
+
+
+>[!tip]
+> 2026 Progress report 2: https://github.com/RealNickyG/RocketryLeadPage/blob/main/005_TheUniversityOfNewcastle_Progress_Report_2.docx?raw=1
 
 ***
 
@@ -154,7 +161,8 @@ This should be due prior to the Tech report, however this was not the case in 20
 
 This will be the final progress report and update before the technical report, and will ask mostly about organization and logistics as well as the same questions in previous reports.
 
-
+>[!tip]
+> 2026 Progress report 3: https://github.com/RealNickyG/RocketryLeadPage/blob/main/Progress%2BReport%2B3%2BTeam%205.docx?raw=1
 
 
 ***
