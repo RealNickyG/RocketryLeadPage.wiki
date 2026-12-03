@@ -70,6 +70,21 @@ Keep a copy of the filled out document and leave one within the box, in a place 
 Repeat until all boxes are filled and filed. Double check ALL Carnet items are packed and signed off, a good method of doing this is by going in ascending order of Carnet items since you should have filled out the checklists similarly.
 
 ***
+# IREC Shipping Handler
+
+As of writing IREC's offical shipping handler is Flagship forwarding. We had used this company in 2026 to ship our goods to the US, and had minimal issues. 
+
+>[!Important]
+>
+> ### 📄 Shipping Forms
+>
+> | Document | Download |
+> |---|---|
+> | **Shipping Form** | [📄 View File](https://github.com/RealNickyG/RocketryLeadPage/blob/main/University%20of%20Newcastle%20IREC%20Shipping%20Team%205.docx) |
+> | **Initial Cargo List** | [📄 View File](https://github.com/RealNickyG/RocketryLeadPage/blob/main/University%20of%20Newcastle%20IREC%202026%20Cargo.xlsx) |
+
+
+***
 
 ### Pickup
 
