@@ -16,13 +16,14 @@ As stated previously, adding and editing the wiki is not only encouraged but exp
 To make these files be immediatly downloadable from clicking on them, add "?raw=1" to the end of the link. Feel free to use existing sections and pages as a guide on how to do this.
 
 The following shows how to upload files and configure them for download in a table:
-
+<details>
+<summary><strong>📝 Uploading Files Guides </strong></summary>
 | Step | Image |
 |:---:|:---:|
 | **Step 1** | <img src="https://raw.githubusercontent.com/RealNickyG/RocketryLeadPage/main/Upload_Process_1.png" width="700"> |
 | **Step 2** | <img src="https://raw.githubusercontent.com/RealNickyG/RocketryLeadPage/main/Upload_Process_2.png" width="700"> |
 | **Step 3** | <img src="https://raw.githubusercontent.com/RealNickyG/RocketryLeadPage/main/Upload_Process_3.png" width="700"> |
-
+</details>
 ##
 # Sections
 Github markdown has a few inbuild formatting tricks you can use to help articulate information. the main 5 I have used are:
