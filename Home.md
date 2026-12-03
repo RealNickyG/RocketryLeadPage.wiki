@@ -8,6 +8,7 @@ Use the Section to the right to navigate through the main pages according to wha
 
 ## Start Here ⬇️
 [Purpose-and-Use](Purpose-and-Use)
+
 The above link will bring you to the first page you should see if you are using this wiki for the first time. It will explain the purpose of this wiki, how to use it, how to add to it as well as guide you to the first resources you should be using while beginning as a NU Rocketry team lead.
 
 &#x20;
