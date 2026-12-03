@@ -10,10 +10,6 @@
 
 - [IREC Year Timeline](general-and-timeline)
 
-## Landing Page
-
-- [NU Rocketry General Planning](Home)
-
 ## Mulalley Planning
 
 - [Mullaley Planning](mulalley-planning)
