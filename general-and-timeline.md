@@ -89,6 +89,8 @@ Also expected is a full list of items you expect to ship, with valuation and wei
 > [!NOTE]
 >📋 **[[International Shipping|international-shipping]]**
 
+>[!tip]
+> We have used different shipping coordinators in the past, in 2024 we used SEKO, in 2025 DHL for shipping to the UK and in 2026 we used IREC's (at the time of writing) official shipping coordinator Flagship Forwarding and their Australian contractor ICAL. Flagship and ICAL were easy to work with and had minimal issues with shipping our goods, while also shipping to a warehouse very close to the competition. From this experience it is highly recommended you use this company, along with previous documentation to help ship your equipment.
 ***
 
 ### Flight Test
