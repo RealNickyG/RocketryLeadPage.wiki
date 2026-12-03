@@ -1,7 +1,9 @@
 # IREC Timeline
 
+This page serves as a guide for leaders in an IREC design cycle, beginning from when team applications are due. Hard dates are not provided since they are liable to change, and you should not rely on this page for dates, but for general timings when things should be done, worked on as well as for future planning. Use this page in conjunction with your official IREC timeline / key dates given by the competition for the most effective use of this resource.
 
 
+***
 
 ### Application
 
